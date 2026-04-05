@@ -1,0 +1,47 @@
+[
+  {
+    "employee_name": "Yuki Tanaka",
+    "employee_email": "yuki.tanaka@company.internal",
+    "department": "Sales",
+    "claim_title": "Client dinner after Osaka workshop",
+    "claim_text": "Merchant: Umami Grill Osaka\nDate: 2026-03-28\nAmount: JPY 18400\nCategory: Meal\nBusiness purpose: Customer dinner after workshop\nReceipt attached: yes",
+    "manager_name": "Akira Fujimoto",
+    "submitted_amount_jpy": 18400,
+    "submitted_date": "2026-03-29",
+    "attachments": ["receipt-osaka-dinner.jpg"]
+  },
+  {
+    "employee_name": "Yuki Tanaka",
+    "employee_email": "yuki.tanaka@company.internal",
+    "department": "Sales",
+    "claim_title": "Client dinner duplicate follow-up",
+    "claim_text": "Merchant: Umami Grill Osaka\nDate: 2026-03-28\nAmount: JPY 18400\nCategory: Meal\nBusiness purpose: Customer dinner after workshop\nReceipt attached: yes",
+    "manager_name": "Akira Fujimoto",
+    "submitted_amount_jpy": 18400,
+    "submitted_date": "2026-03-30",
+    "attachments": ["receipt-osaka-dinner-copy.jpg"]
+  },
+  {
+    "employee_name": "Rina Patel",
+    "employee_email": "rina.patel@company.internal",
+    "department": "Marketing",
+    "claim_title": "Campaign taxi expenses",
+    "claim_text": "Merchant: Tokyo Taxi Cooperative\nDate: 2026-03-25\nAmount: JPY 6200\nCategory: Transport\nBusiness purpose: Travel between event venue and hotel\nReceipt attached: no",
+    "manager_name": "Mika Hayashi",
+    "submitted_amount_jpy": 6200,
+    "submitted_date": "2026-03-26",
+    "attachments": []
+  },
+  {
+    "employee_name": "Daichi Mori",
+    "employee_email": "daichi.mori@company.internal",
+    "department": "Design",
+    "claim_title": "Conference registration reimbursement",
+    "claim_text": "Merchant: Design Forward Tokyo\nDate: 2026-03-15\nAmount: JPY 78000\nCategory: Conference\nBusiness purpose: UX leadership conference\nReceipt attached: yes",
+    "manager_name": "Tara Menon",
+    "submitted_amount_jpy": 78000,
+    "submitted_date": "2026-03-31",
+    "attachments": ["conference-invoice.pdf"]
+  }
+]
+

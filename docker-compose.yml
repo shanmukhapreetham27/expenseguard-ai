@@ -1,0 +1,21 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: ./services/api/Dockerfile
+    ports:
+      - "8200:8200"
+    environment:
+      ALLOWED_ORIGINS: http://localhost:3200
+
+  web:
+    build:
+      context: .
+      dockerfile: ./apps/web/Dockerfile
+    ports:
+      - "3200:3200"
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8200
+    depends_on:
+      - api
+
