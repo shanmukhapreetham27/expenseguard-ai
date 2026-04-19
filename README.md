@@ -13,9 +13,10 @@ This project is intentionally scoped to feel like a strong internship deliverabl
 - Produces reviewer-friendly summaries and risk labels
 - Supports approve, reject, and request-more-info actions from a dashboard
 
-## Why it fits Plaid's internship
+## Why it fits AI research and content roles
 
-- Focuses on internal operational efficiency rather than external product features
+- Shows how dense claim information can be condensed into clear reviewer-facing summaries
+- Highlights explainable outputs, risk communication, and structured decision support
 - Shows practical AI-style document processing with deterministic business rules
 - Uses `Python`, `FastAPI`, `TypeScript`, `Next.js`, and `Docker`
 - Maps cleanly to future `GCP + OCR + Vertex AI` architecture
@@ -96,3 +97,7 @@ npm run dev -- -p 3200
 - Implemented field extraction, policy validation, duplicate detection, and reviewer summaries for finance operations
 - Designed the system to evolve toward `GCP Document AI + Vertex AI` powered document workflows
 
+## Communication angle
+
+- Useful for discussing how AI can summarize policy-heavy financial information into faster, more explainable decisions
+- Demonstrates concise risk communication for a professional review workflow
